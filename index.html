@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohit Sharma Fansite | Hitman Zone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <nav class="container nav-inner">
+      <div class="brand">
+        <div class="brand-logo">RS</div>
+        <div>
+          <h1 class="brand-title">Hitman Zone</h1>
+          <p class="brand-subtitle">Rohit Sharma Fansite</p>
+        </div>
+      </div>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle Menu">☰</button>
+
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#records">Records</a></li>
+        <li><a href="#captaincy">Captaincy</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button id="dark-toggle" class="btn-outline-sm">Toggle Light Mode</button>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="nav-menu-mobile" class="nav-menu-mobile hidden">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#records">Records</a></li>
+        <li><a href="#captaincy">Captaincy</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button id="dark-toggle-mobile" class="btn-outline-sm full-width">Toggle Light Mode</button>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">ROHIT GURUNATH SHARMA</p>
+          <h2 class="hero-title">
+            The <span class="accent">Hitman</span> of World Cricket
+          </h2>
+          <p class="hero-desc">
+            Rohit Sharma is one of the most destructive opening batters, known for his elegant stroke play,
+            huge sixes and the ability to convert starts into massive scores, including three ODI double centuries.
+          </p>
+          <p class="hero-subdesc">
+            As India’s captain across formats, he has led the team to multiple ICC finals and titles, including the T20 World Cup 2024 and Champions Trophy 2025.
+          </p>
+          <div class="hero-actions">
+            <a href="#records" class="btn-primary">View Legendary Records</a>
+            <a href="#subscribe" class="btn-outline">Join Hitman Fan Club</a>
+          </div>
+        </div>
+
+        <div class="hero-card-wrapper">
+          <div class="hero-glow"></div>
+          <div class="hero-card">
+            <div class="hero-image" style="background-image:url('https://i.pinimg.com/1200x/c5/79/54/c57954091f4ef7091cecb89e722ec3a7.jpg');"></div>
+            <div class="hero-card-body">
+              <h3>“Hitman”</h3>
+              <p>
+                Rohit’s nickname “Hitman” became popular after his first ODI double hundred, when commentators highlighted his explosive batting.
+              </p>
+              <div class="badges">
+                <span class="badge badge-emerald">Opener</span>
+                <span class="badge badge-blue">India Captain</span>
+                <span class="badge badge-fuchsia">Mumbai Indians Legend</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Records Showcase Grid -->
+    <section id="records" class="container section">
+      <div class="section-header-row">
+        <div>
+          <h2 class="section-title">Iconic Records &amp; Milestones</h2>
+          <p class="section-subtitle">
+            A quick showcase of why Rohit Sharma is a once‑in‑a‑generation white‑ball giant.
+          </p>
+        </div>
+        <button id="toggle-odi-200s" class="btn-outline-sm desktop-only">
+          Show ODI Double Centuries
+        </button>
+      </div>
+
+      <div class="grid-3">
+        <!-- Card 1 -->
+        <article class="card">
+          <h3 class="card-title">Triple ODI Double Centuries</h3>
+          <p class="card-text">
+            Rohit is the only batter with three ODI double hundreds: 209 vs Australia, 264 vs Sri Lanka, and 208* vs Sri Lanka.
+          </p>
+          <button id="toggle-odi-200s-sm" class="link-btn mobile-only">
+            Show ODI Double Centuries
+          </button>
+          <ul id="odi-200s-list" class="odi-list hidden">
+            <li>2013 – 209 vs Australia, Bengaluru.</li>
+            <li>2014 – 264 vs Sri Lanka, Kolkata (ODI world record).</li>
+            <li>2017 – 208* vs Sri Lanka, Mohali.</li>
+          </ul>
+        </article>
+
+        <!-- Card 2 -->
+        <article id="captaincy" class="card">
+          <h3 class="card-title">ICC Finals &amp; Titles</h3>
+          <p class="card-text">
+            Rohit led India to four consecutive ICC finals: WTC 2023, ODI World Cup 2023, T20 World Cup 2024 and Champions Trophy 2025, winning the last two.
+          </p>
+          <p class="card-muted">
+            His ICC win‑loss record as captain is among the best in modern cricket.
+          </p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <h3 class="card-title">Century Machine</h3>
+          <p class="card-text">
+            Rohit has crossed 50 international centuries across formats, including more than 30 ODI hundreds, with nine tons against Australia alone.
+          </p>
+          <p class="card-muted">
+            He also holds the record for most hundreds in a single World Cup edition (five in 2019).
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gallery / Moments -->
+    <section id="gallery" class="gallery-section">
+      <div class="container section">
+        <div class="section-header">
+          <h2 class="section-title">Unforgettable Hitman Moments</h2>
+          <p class="section-subtitle">
+            Iconic snapshots from Rohit Sharma’s white-ball career.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="gallery-card">
+            <div class="gallery-image" style="background-image:url('https://media.gettyimages.com/id/461701844/photo/carlton-mid-odi-tri-series-game-2.jpg?s=1024x1024&w=gi&k=20&c=zDQcPO3LitVM-bZT0kP9QLiVSjIrWvR9jPqAKi22E4k=');"></div>
+            <div class="gallery-body">
+              <h3>264 vs Sri Lanka, Eden Gardens</h3>
+              <p>Highest individual ODI score: 264 off 173 balls, with 33 fours and 9 sixes.</p>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-image" style="background-image:url('https://media.gettyimages.com/id/1153223827/photo/topshot-cricket-wc-2019-ban-ind.jpg?s=1024x1024&w=gi&k=20&c=ce8cwsPAxnRwMHYYKOsPU93QPHpHhJr_gk7VO2WeL80=');"></div>
+            <div class="gallery-body">
+              <h3>World Cup Run</h3>
+              <p>Five centuries in the 2019 World Cup, the most by any batter in a single edition.</p>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-image" style="background-image:url('https://media.gettyimages.com/id/2159921789/photo/india-cricket-wc-t20-2024.jpg?s=1024x1024&w=gi&k=20&c=Ta6Wx54q6-F9rACKMzIJt5OD6l-7xUU4UGqImfa2AQk=');"></div>
+            <div class="gallery-body">
+              <h3>T20 World Cup 2024 Glory</h3>
+              <p>As T20I captain, he guided India to a long‑awaited T20 World Cup trophy in 2024.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subscribe & Contact -->
+    <section id="subscribe" class="container section">
+      <div class="grid-2">
+        <div>
+          <h2 class="section-title">Join the Hitman Fan Club</h2>
+          <p class="card-text">
+            Get notified whenever Rohit smashes a ton or grabs another trophy. (Just a demo form for this induction task.)
+          </p>
+          <form id="subscribe-form" class="subscribe-form">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" type="email" required placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="fav-innings">Favourite Rohit Innings</label>
+              <input id="fav-innings" type="text" placeholder="e.g., 264 vs Sri Lanka" />
+            </div>
+            <button type="submit" class="btn-primary">Subscribe</button>
+          </form>
+          <p id="subscribe-message" class="subscribe-message hidden"></p>
+        </div>
+
+        <div id="contact" class="card">
+          <h3 class="card-title">About This Website</h3>
+          <p class="card-text">
+            This fansite is a WebWiz Induction Task project built with semantic HTML, custom CSS, and simple Vanilla JavaScript for interactivity.
+          </p>
+          <ul class="feature-list">
+            <li>✔ Navbar with logo and navigation.</li>
+            <li>✔ Hero section with headline and sub‑headline.</li>
+            <li>✔ Responsive showcase grid (1 column mobile, 3 columns desktop).</li>
+            <li>✔ Styled cards with rounded corners, shadows and hover effects.</li>
+            <li>✔ Dark/light mode toggle, subscribe box with confirmation, show/hide section using JS.</li>
+          </ul>
+          <div class="credits">
+            <p>Made with love by: <strong>Rakshit Kumar</strong></p>
+            <p>Roll Number: <strong>Your Roll No</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Hitman Zone • Fan‑made tribute, not an official site.</p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/rakshit-kumar-842124386" target="_blank">LinkedIn</a>
+        <a href="#hero">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Navbar mobile toggle
+    const navToggle = document.getElementById('nav-toggle');
+    const navMenuMobile = document.getElementById('nav-menu-mobile');
+    navToggle.addEventListener('click', () => {
+      navMenuMobile.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when a link is clicked
+    navMenuMobile.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navMenuMobile.classList.add('hidden'));
+    });
+
+    // Light / Dark mode toggle
+    function toggleTheme() {
+      document.body.classList.toggle('light-mode');
+      const isLight = document.body.classList.contains('light-mode');
+      const label = isLight ? 'Toggle Dark Mode' : 'Toggle Light Mode';
+      document.getElementById('dark-toggle').textContent = label;
+      document.getElementById('dark-toggle-mobile').textContent = label;
+    }
+    document.getElementById('dark-toggle').addEventListener('click', toggleTheme);
+    document.getElementById('dark-toggle-mobile').addEventListener('click', toggleTheme);
+
+    // Subscribe form
+    const subscribeForm = document.getElementById('subscribe-form');
+    const subscribeMsg = document.getElementById('subscribe-message');
+
+    subscribeForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('email').value;
+      const fav = document.getElementById('fav-innings').value || 'a Hitman special';
+
+      subscribeMsg.textContent = `Welcome to the Hitman Fan Club, ${email}! We’ll ping you when Rohit plays another ${fav}.`;
+      subscribeMsg.classList.remove('hidden');
+      subscribeForm.reset();
+    });
+
+    // Show / hide ODI double centuries section
+    const toggleBtns = [
+      document.getElementById('toggle-odi-200s'),
+      document.getElementById('toggle-odi-200s-sm')
+    ];
+    const odiList = document.getElementById('odi-200s-list');
+
+    toggleBtns.forEach(btn => {
+      if (btn) {
+        btn.addEventListener('click', () => {
+          odiList.classList.toggle('hidden');
+          const visible = !odiList.classList.contains('hidden');
+          toggleBtns.forEach(b => {
+            if (b) b.textContent = visible ? 'Hide ODI Double Centuries' : 'Show ODI Double Centuries';
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>
